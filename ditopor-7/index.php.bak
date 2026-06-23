@@ -1,0 +1,8 @@
+<?php
+require_once __DIR__ . '/../auth.php';
+requireLogin();
+
+include 'config.php';
+
+$search = isset($_GET['search']) ? $_GET['search'] : '';
+$category = isset($_GET['category']) ? $_GET['category'] : '';
